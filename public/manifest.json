@@ -1,0 +1,59 @@
+{
+	"name":"McBank",
+	"short_name":"McBank",
+	"description": "McBank is a newly established bank of MCS department.",
+	"start_url": "/mcbank/?source=pwa",
+	"scope": "/mcbank",
+	"lang": "en-PG",
+	"theme_color": "#5f9ea0",
+	"display": "standalone",
+	"background_color": "#f5f5f5",
+	"orientation": "portrait-primary",
+	"icons":[
+		{
+			"src":"./android-chrome-192x192.png",
+			"sizes":"192x192",
+			"type":"image/png"
+		},
+		{
+			"src":"./android-chrome-512x512.png",
+			"sizes":"512x512",
+			"type":"image/png"
+		}
+	],
+	"screenshots": [
+		{
+			"src": "./screenshots/in-app.png",
+			"sizes": "860x722",
+			"type": "image/png"
+		}
+	],
+	"shortcuts": [
+		{
+			"url": "/mcbank/account.php",
+			"name": "Account",
+			"short_name": "Account",
+			"description": "View your bank account"
+		},
+		{
+			"url": "/mcbank/transactions.php",
+			"name": "Transactions",
+			"short_name": "Transactions",
+			"description": "Make online payments"
+		}
+	],
+	"handlers": [
+		{
+			"protocol": "web+search",
+			"url": "/mcbank/search.php?q=%s"
+		}
+	],
+	"related_applications": [
+		{
+			"platform": "play",
+			"id": "com.example.play",
+			"url": "https://play.google.com/store/app"
+		}
+	],
+	"prefer_related_applications": true
+}

@@ -1,0 +1,7 @@
+[x] Creating a receipt after successful transactions
+[x] Admin
+[x] Restrict admin from the customer pages likewise restrict customer from admin pages
+[x] Redesign dashboard to include other account types (transaction, term deposit, savings)
+[x] About Us, Contact Us page
+[x] create restriction for insuficient balance
+

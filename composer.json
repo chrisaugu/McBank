@@ -1,0 +1,31 @@
+{
+    "name": "mcbank",
+    "description": "application server for McBank",
+    "scripts": {
+        "tests": "phpunit tests",
+        "testsVerbose": "@tests -vvv"
+    },
+    "require": {
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "McBank\\": "src/",
+            "McBank\\Tests\\": "tests/",
+            "McBank\\Api\\": "api/"
+        }
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Christian Augustyn",
+            "email": "chrisaugu61@gmail.com"
+        },
+        {
+            "name": "Joddy Lelesi",
+            "email": "joddyvl@gmail.com"
+        }
+    ]
+}
